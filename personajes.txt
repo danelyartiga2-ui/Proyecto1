@@ -9,3 +9,7 @@ personajes
 8-sirenita
 9-rapunzel
 10-blancanieves
+11- nemesis
+12-malefica
+13- kimberly
+14-janiry
