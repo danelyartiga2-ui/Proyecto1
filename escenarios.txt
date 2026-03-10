@@ -1,0 +1,11 @@
+escenarios
+1- copan
+2- utila
+3- roatan
+4-suiza 
+5- colombia
+6-argentina
+7-guanaja
+8-tela
+9-ceiba
+10-trujillo
